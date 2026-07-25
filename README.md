@@ -1,5 +1,3 @@
-# Cross-Platform Architect 🏗️
-
 > 跨端技术选型架构师 — 从商业成本、团队基因、长期维护三维度给出技术选型决策与避坑指南。
 
 面向 AI Agent 的跨端技术选型 Skill，帮助开发者、CTO、创业者在 Flutter / React Native / uni-app / Taro / 纯原生 / 鸿蒙等方案中做出最优决策。
@@ -28,7 +26,7 @@
 ```
 skills/
 └── crossplatform-architect/
-    ├── crossplatform-architect.md
+    ├── SKILL.md
     ├── LICENSE
     ├── README.md
     └── references/
@@ -48,7 +46,7 @@ skills/
 
 ```
 crossplatform-architect/
-├── crossplatform-architect.md     # 主文件（决策树 + 输出格式 + 异常处理 + FAQ）
+├── SKILL.md                       # 主文件（决策树 + 输出格式 + 异常处理 + FAQ）
 ├── LICENSE                        # Apache 2.0 开源协议
 ├── README.md                      # 本文件
 └── references/                    # 深度参考文档
