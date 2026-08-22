@@ -1,3 +1,5 @@
+[简体中文](README.md) | [English](README_EN.md)
+
 > 跨端技术选型架构师 — 从商业成本、团队基因、长期维护三维度给出技术选型决策与避坑指南。
 
 面向 AI Agent 的跨端技术选型 Skill，帮助开发者、CTO、创业者在 Flutter / React Native / uni-app / Taro / 纯原生 / 鸿蒙等方案中做出最优决策。
